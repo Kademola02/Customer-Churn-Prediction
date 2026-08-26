@@ -1,0 +1,4 @@
+churn-env/
+__pycache__/
+*.pyc
+data/telco_churn.csv
