@@ -67,4 +67,4 @@ python train.py        # Train and compare models
 python explain.py      # Generate SHAP plots
 streamlit run app.py   # Launch the interactive prediction app
 Author
-Built by Kazeem Ademola: AI engineering portfolio project.
+Built by [Kazeem Ademola](https://github.com/Kademola02) as a self-directed machine learning portfolio project.
